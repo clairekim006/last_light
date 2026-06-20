@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Last Light Tower</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="hud" aria-label="Game statistics">
+      <div class="brand">LAST LIGHT</div>
+      <div class="stat"><span>Score</span><strong id="score">0000</strong></div>
+      <div class="stat health-stat">
+        <span>Tower</span>
+        <div class="health-track"><div id="healthBar" class="health-fill"></div></div>
+        <strong id="healthText">100</strong>
+      </div>
+      <div class="stat"><span>Wave</span><strong id="wave">01</strong></div>
+    </header>
+
+    <section id="game" class="game" aria-label="Last Light Tower game area">
+      <canvas id="canvas"></canvas>
+      <div class="vignette"></div>
+      <div id="direction" class="direction-indicator" aria-live="polite">BEARING 000&deg;</div>
+
+      <div id="overlay" class="overlay">
+        <div class="eyebrow">THE DARK IS CLOSING IN</div>
+        <h1 id="overlayTitle">LAST<br><em>LIGHT</em></h1>
+        <p id="overlayText">Enemies surround the tower. Rotate the cannon through 360 degrees and hold the center.</p>
+        <button id="startButton">BEGIN WATCH <span>SPACE</span></button>
+        <div class="controls">
+          <div><kbd>&larr;</kbd><kbd>&rarr;</kbd><span>Rotate cannon</span></div>
+          <div><kbd class="space-key">SPACE</kbd><span>Fire</span></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span><i class="key-mini">&larr;</i><i class="key-mini">&rarr;</i> ROTATE</span>
+      <span><i class="key-mini wide">SPACE</i> FIRE</span>
+      <span class="tip">Threats can approach from every direction</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
